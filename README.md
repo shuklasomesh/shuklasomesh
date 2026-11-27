@@ -3,6 +3,8 @@
 **Full-stack and AI agent developer.** I build complete web products, from the database to deployment:
 Java Spring Boot on the backend, Next.js or React on the front end, and AI agents that do real work inside them.
 
+**Portfolio:** [aicoworkerr.si](https://aicoworkerr.si) · paste a job description and see exactly where I fit
+
 **Open to freelance work:** [hire me on Upwork](https://www.upwork.com/freelancers/~017a42c79cd738dcf3)
 
 ### What I build
